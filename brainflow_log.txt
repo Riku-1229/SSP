@@ -1,0 +1,9 @@
+[2025-12-01 16:10:07.068] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2025-12-01 16:10:07.068] [board_logger] [trace] Board object created -1
+[2025-12-01 16:10:07.069] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
+[2025-12-01 16:13:28.821] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2025-12-01 16:13:28.822] [board_logger] [trace] Board object created -1
+[2025-12-01 16:13:28.822] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
+[2025-12-01 16:16:16.595] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2025-12-01 16:16:16.595] [board_logger] [trace] Board object created -1
+[2025-12-01 16:16:16.595] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
