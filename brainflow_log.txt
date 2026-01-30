@@ -5727,3 +5727,15 @@
 [2026-01-29 18:06:39.494] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
 [2026-01-29 18:06:39.494] [board_logger] [trace] Board object created -1
 [2026-01-29 18:06:39.495] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
+[2026-01-30 16:43:04.989] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2026-01-30 16:43:04.989] [board_logger] [trace] Board object created -1
+[2026-01-30 16:43:04.989] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
+[2026-01-30 18:09:12.507] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2026-01-30 18:09:12.509] [board_logger] [trace] Board object created -1
+[2026-01-30 18:09:12.510] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
+[2026-01-30 18:12:14.481] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2026-01-30 18:12:14.481] [board_logger] [trace] Board object created -1
+[2026-01-30 18:12:14.482] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
+[2026-01-30 18:12:39.357] [board_logger] [info] incoming json: {"file":"","file_anc":"","file_aux":"","ip_address":"","ip_address_anc":"","ip_address_aux":"","ip_port":0,"ip_port_anc":0,"ip_port_aux":0,"ip_protocol":0,"mac_address":"","master_board":-100,"other_info":"","serial_number":"","serial_port":"","timeout":0}
+[2026-01-30 18:12:39.357] [board_logger] [trace] Board object created -1
+[2026-01-30 18:12:39.357] [board_logger] [trace] File Streamer, file: brainflow_data.csv, mods: w
