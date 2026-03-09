@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.meta.xr.mrutilitykit": "83.0.3",
+    "com.meta.xr.mrutilitykit": "83.0.4",
     "com.meta.xr.sdk.core": "81.0.0",
     "com.meta.xr.sdk.interaction.ovr": "83.0.3",
     "com.unity.ai.navigation": "2.0.9",
